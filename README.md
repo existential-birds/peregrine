@@ -4,6 +4,11 @@
 
 # Peregrine
 
+<p align="center">
+  <a href="https://github.com/existential-birds/peregrine/tree/main"><img alt="Development version on main" src="https://img.shields.io/badge/Version-main-FFD64D?style=for-the-badge&amp;logo=github&amp;logoColor=FFD64D&amp;labelColor=16132B"></a>
+  <a href="https://github.com/existential-birds/peregrine/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-E39DFD?style=for-the-badge&amp;labelColor=16132B"></a>
+</p>
+
 Apple Silicon LLM inference-optimisation harness built around measured Metal ceilings and interleaved A/B benchmarks (`ledger.jsonl`).
 
 ## Quick Start
